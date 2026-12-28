@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procrastinão</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div id="titulo">
+            <img src="/to-do-list/assets/logo.jpg" alt="Logo do Procrastinão" height="30" width="30">
+            <h3><strong>Procrastinão</strong> - Sua lista de tarefas
+            </h3>
+        </div>
+
+        <div id="barra-pesquisa">
+            <form action="" method="get">
+                <input type="text" name="pesquisa" id="pesquisa" placeholder="Pesquisar tarefas, projetos...">
+            </form>
+        </div>
+
+        <div id="notificacoes">
+            <button id="btn-notificacoes" type="button" aria-label="Abrir notificações">
+                <img src="/to-do-list/assets/notificacao.png" alt="Notificações" height="30" width="30">
+            </button>
+
+            <div id="painel-notificacoes">
+            <h4>Notificações</h4>
+            <p>Nenhuma notificação no momento.</p>
+        </div>
+        </div>
+
+        <div id="tema">
+            <button id="btn-tema" type="button">Alternar Tema</button>
+        </div>
+    </header>
+    <main>
+        <section id="boas-vindas">
+            <h2>Olá. Bem-vindo(a) ao Procrastinão!</h2>
+            <p>Você tem tarefas para organizar hoje!</p>
+        </section>
+        <section id="cards">
+            <div id="total-tarefas">
+                <img src="/to-do-list/assets/total-tasks.png" alt="Tarefas" height="30" width="30">
+                <h4>Total de Tarefas</h4>
+                <p id="total-tasks-count">0</p>
+            </div>
+
+            <div id="tarefas-concluidas">
+                <img src="/to-do-list/assets/tasks-concluidas.png" alt="Tarefas Concluídas" height="30" width="30">
+                <h4>Tarefas Concluídas</h4>
+                <p id="completed-tasks-count">0</p>
+            </div>
+
+            <div id="tarefas-pendentes">
+                <img src="/to-do-list/assets/tasks-pendentes.png" alt="Tarefas Pendentes" height="30" width="30">
+                <h4>Tarefas Pendentes</h4>
+                <p id="pending-tasks-count">0</p>
+            </div>
+        </section>
+
+        <section id="lista-tarefas">
+            <h3>Minhas Tarefas</h3>
+            <p>Organize suas atividades e acompanhe seu progresso</p>
+            <button id="btn-nova-tarefa" type="button">+ Nova Tarefa</button>
+
+            <form id="form-tarefa">
+                <input type="text" id="nome-tarefa" placeholder="Nome da Tarefa">
+                <textarea id="descricao-tarefa" placeholder="Descrição da Tarefa"></textarea>
+                <select id="prioridade-tarefa">
+                    <option value="baixa">Baixa</option>
+                    <option value="media">Média</option>
+                    <option value="alta">Alta</option>
+                </select>
+                <input type="date" id="data-tarefa">
+                <button id="btn-cadastrar-tarefa" type="submit">cadastrar Tarefa</button>
+            </form>
+
+            <div id="filtros-tarefas">
+                <button id="filtro-todas" type="button">Todas</button>
+                <button id="filtro-pendentes" type="button">Pendentes</button>
+                <button id="filtro-concluidas" type="button">Concluídas</button>
+            </div>
+
+            <div id="tarefas-container">
+                <div id="modelo-tarefa">
+                    <h4>Nome da Tarefa</h4>
+                    <p>Descrição da Tarefa</p>
+                    <p>Prioridade: Média</p>
+                    <p>Data de Entrega: 00/00/0000</p>
+
+                    <button id="btn-concluir" type="button">Concluir</button>
+                    <button id="btn-excluir" type="button">Excluir</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
